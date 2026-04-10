@@ -21,7 +21,13 @@ def main() -> None:
     discount_value = total_cost * discount_rate
     final_cost = total_cost - discount_value
 
-
+    print("=== КАЛЬКУЛЯТОР СКИДКИ ===")
+    print(f"Цена за единицу: {price:.2f} руб")
+    print(f"Количество: {quantity}")
+    print(f"Стоимость без скидки: {total_cost:.2f} руб")
+    print(f"Скидка: {discount_rate * 100:.0f}%")
+    print(f"Размер скидки: {discount_value:.2f} руб")
+    print(f"Итоговая стоимость: {final_cost:.2f} руб")
 
 
 if __name__ == "__main__":
