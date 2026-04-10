@@ -18,7 +18,10 @@ def main() -> None:
     temperature_f = temperature_c * 9 / 5 + 32
     water_state = get_water_state(temperature_c)
 
-
+    print("=== КОНВЕРТЕР ТЕМПЕРАТУР ===")
+    print(f"Температура: {temperature_c:.2f} °C")
+    print(f"Температура: {temperature_f:.2f} °F")
+    print(f"Состояние воды: {water_state}")
 
 
 if __name__ == "__main__":
