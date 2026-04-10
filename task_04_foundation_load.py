@@ -17,6 +17,20 @@ def main() -> None:
     }
 
 
+    if day_number not in days:
+        print("Ошибка: номер дня должен быть в диапазоне от 1 до 7.")
+        return
+
+    day_name = days[day_number]
+    is_workday = day_number <= 5
+    mode = "Рабочий" if is_workday else "Выходной"
+    note = '8:00 - начало смены' if is_workday else 'Отдых'
+
+    print("=== РАБОЧИЙ ГРАФИК ===")
+    print(f"Номер дня: {day_number}")
+    print(f"День недели: {day_name}")
+    print(f"Режим: {mode}")
+    print(f"Примечание: {note}")
 
 if __name__ == "__main__":
     main()
