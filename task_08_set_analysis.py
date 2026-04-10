@@ -21,6 +21,15 @@ def main() -> None:
         )
         if count == 2:
             exactly_two.add(material)
+    print("=== АНАЛИЗ ЗАКАЗОВ ===")
+    print(f"Подрядчик 1: {sorted(contractor_1)}")
+    print(f"Подрядчик 2: {sorted(contractor_2)}")
+    print(f"Подрядчик 3: {sorted(contractor_3)}")
+    print("-" * 36)
+    print(f"Все уникальные материалы: {sorted(all_unique)}")
+    print(f"Общие для всех: {sorted(common_for_all)}")
+    print(f"Только у первого: {sorted(only_first)}")
+    print(f"Ровно у двух: {sorted(exactly_two)}")
 
 
 
