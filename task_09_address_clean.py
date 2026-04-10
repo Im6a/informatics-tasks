@@ -29,7 +29,14 @@ def clean_address(address: str) -> str:
 
 
 def main() -> None:
-
+    """Выводит сравнение исходных и очищенных адресов."""
+    print("=== СРАВНЕНИЕ ===")
+    for index, address in enumerate(addresses, start=1):
+        cleaned = clean_address(address)
+        print(f"#{index}")
+        print(f"ДО: '{address}'")
+        print(f"ПОСЛЕ: '{cleaned}'")
+        print()
 
 
 if __name__ == "__main__":
